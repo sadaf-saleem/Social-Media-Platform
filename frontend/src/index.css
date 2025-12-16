@@ -1,0 +1,25 @@
+@import "tailwindcss";
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+  
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen',
+      'Ubuntu', 'Cantarell', 'Fira Sans', 'Droid Sans', 'Helvetica Neue',
+      sans-serif;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    background: linear-gradient(to bottom right, #f9fafb, #ffffff, #eff6ff);
+    color: #1e293b;
+  }
+  
+  #root {
+    background: transparent;
+  }
+  
+  img[src=""], img:not([src]), img[src="undefined"] {
+    display: none !important;
+  }
+}
